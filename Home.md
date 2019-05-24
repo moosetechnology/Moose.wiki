@@ -1,1 +1,1 @@
-Welcome to the Moose wiki!
+The wiki has been moved to [https://github.com/moosetechnology/moose-wiki](https://github.com/moosetechnology/moose-wiki)
